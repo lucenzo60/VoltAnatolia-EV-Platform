@@ -1,0 +1,6 @@
+(kicad_sch (version 20250114) (generator "voltanatolia_rev1_1") (generator_version "10.0") (uuid "a5feefb3-dc83-43aa-a1a2-da4f8f55ae3a")
+  (paper "A3")
+  (title_block (title "VoltAnatolia 2027 Unified VCU + Air ECU Carrier") (rev "Rev 1.1") (company "VoltAnatolia"))
+  (text "REV 1.1: 4L 2oz | Dual MBR3045CT | TPS54302DDCR EN Floating 5.18V | 3-way SS34 OR-ing + AMS1117-3.3\n20x EL817S1+BZT52C12+AOD4184A MOSFET Channels | Fail-Safe Bender IMD (Q_IMD_INV+JP_IMD_POL) | SN65HVD230DR CAN" (exclude_from_sim no) (at 30 30 0) (effects (font (size 2.5 2.5))))
+  (sheet_instances (path "/" (page "1")))
+)

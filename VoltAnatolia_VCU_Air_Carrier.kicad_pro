@@ -1,0 +1,37 @@
+{
+  "board": {
+    "3dviewsettings": {},
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.25
+      },
+      "rules": {
+        "min_clearance": 0.2,
+        "min_track_width": 0.2,
+        "min_via_diameter": 0.6
+      }
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "VoltAnatolia_VCU_Air_Carrier.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "meta": {
+      "version": 2
+    }
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    }
+  },
+  "sheets": [
+    [
+      "e4a1c8e1-48d2-4d30-9f50-111111111111",
+      "Root"
+    ]
+  ]
+}
